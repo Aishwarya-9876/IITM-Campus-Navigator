@@ -1,0 +1,96 @@
+# ID|Name|Category
+1|Aerospace Engineering|Department
+2|Applied Mechanics|Department
+3|Bio-Technology|Department
+4|Chemical Engineering|Department
+5|Chemistry|Department
+6|Civil Engineering|Department
+7|Computer Science & Engineering|Department
+8|Electrical Engineering|Department
+9|Humanities & Social Sciences|Department
+10|DOMS Block|Department
+11|Mathematics|Department
+12|Mechanical Engineering|Department
+13|Metallurgical & Materials Engineering|Department
+14|Ocean Engineering|Department
+15|Physics|Department
+16|Engineering Design|Department
+17|R&AC|Centre
+18|Central Electronic Centre|Centre
+19|Central Workshop|Centre
+20|Centre for Continuing Education|Centre
+21|Central Photographic Section|Centre
+22|Central Glass Blowing Section|Centre
+23|Centre for Composite Technology|Centre
+24|Dr. Deshpande Centre (CSDF/FOSSEE)|Centre
+25|Material Science Research Centre (MSRC)|Centre
+26|RCEHMT|Centre
+27|Sophisticated Analytical Instruments Facility (SAIF)|Centre
+28|PG Senapathy Centre (Computer Centre)|Centre
+29|NCCRD|Centre
+30|Academic Complex|Common Facility
+31|Administrative Block|Common Facility
+32|Central Library|Common Facility
+33|Cafe Coffee Day / Tata Book House|Common Facility
+34|Canteen & Food Court|Common Facility
+35|Hospital|Common Facility
+36|Industrial Consultancy & Sponsored Research Centre (IC&SR)|Common Facility
+37|JEE / GATE Office|Common Facility
+38|Campus Cafe|Common Facility
+40|Alakananda Hostel|Hostel
+41|Brahmaputra Hostel|Hostel
+42|Cauvery Hostel|Hostel
+43|Ganga Hostel|Hostel
+44|Godavari Hostel|Hostel
+45|Yamuna Hostel|Hostel
+46|Krishna Hostel|Hostel
+47|Mahanadi Hostel|Hostel
+48|Mandakini Hostel|Hostel
+49|Narmada Hostel|Hostel
+50|Pamba Hostel|Hostel
+51|Saraswathi Hostel|Hostel
+52|Sarayu Hostel|Hostel
+53|Sharavathi Hostel|Hostel
+54|Sindhu Hostel|Hostel
+55|Tamiraparani Hostel|Hostel
+56|Tapti Hostel|Hostel
+60|Himalaya (Mega Mess II)|Hostel Facility
+62|Quark|Hostel Facility
+63|OAT (Open Air Theatre)|Hostel Facility
+64|SAC (Student Activity Centre)|Hostel Facility
+66|Skating Track / Sangam Ground|Sports
+67|STP (Sewage Treatment Plant)|Facility
+68|Swimming Pool|Sports
+69|Taramani Guest House|Guest House
+71|Vindhya Mess & Tiffanys (Mega Mess I)|Hostel Facility
+72|NCC Building|Building
+73|GFRG Demonstration Building|Building
+74|IRCTC Cafeteria|Hostel Facility
+75|K.V. Sangathan Office|Public Facility
+76|Kendriya Vidyalaya / Central School|School
+77|Community Hall & Ladies Club|Community Facility
+79|Post Office|Public Facility
+80|SBI (State Bank of India)|Public Facility
+81|Canara Bank|Public Facility
+82|Telephone Exchange & Maintenance Office|Public Facility
+85|Vanavani School|School
+86|Shopping Centre|Public Facility
+87|Chemplast Cricket Ground|Sports
+88|Football Ground|Sports
+89|Hockey Ground|Sports
+90|Basketball & Tennis Courts|Sports
+91|Volleyball Court|Sports
+92|Badminton Court|Sports
+93|Stadium|Sports
+94|Aadhipureshwarar Temple|Temple
+95|Main Gate|Gate
+97|Research Park Gate|Gate
+98|Velachery Gate|Gate
+99|Adyar Gate|Gate
+100|Bhadra Hostel|Hostel
+101|Swarnamukhi Hostel|Hostel
+102|Sports Complex One (SAC)|Sports
+103|Sports Complex Two (Chemplast/Swimming Pool area)|Sports
+104|Arulmigu Vana Sasta Temple|Temple
+105|Sri Jalakanteshwara Temple|Temple
+106|Peeli Amman Temple|Temple
